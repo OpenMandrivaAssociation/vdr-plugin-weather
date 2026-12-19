@@ -3,7 +3,7 @@
 Summary:	VDR plugin: Displays the current weather conditons
 Name:		vdr-plugin-%plugin
 Version:	0.2.1e
-Release:	15
+Release:	16
 Group:		Video
 License:	GPL
 URL:		https://www.moldaner.de/vdr/
@@ -23,10 +23,10 @@ Displays the current weather conditions for a selected location.
 
 %prep
 %setup -q -n %plugin-%{version}
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
-%patch3 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
+%patch 3 -p1
 %vdr_plugin_prep
 chmod 0644 HISTORY README
 
